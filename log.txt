@@ -1,0 +1,6 @@
+2025-11-23 08:15:23 - Server started
+2025-01-12 09:00:10 - User 'An' logged in
+2025-01-12 10:45:02 - User 'Binh' uploaded a file
+2025-01-11 14:32:55 - User 'Chau' logged out
+2025-01-12 12:10:33 - Error: cannot connect to database
+2025-01-10 07:00:00 - Backup completed
